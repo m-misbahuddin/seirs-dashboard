@@ -1,0 +1,17 @@
+# Regenerable / large outputs
+data/artifacts/
+data/external/
+tmp/
+tmp_*.R
+*.log
+
+# pomp compiled C snippets
+**/tmp/
+*.o
+*.so
+*.dll
+
+# R session cruft
+.Rhistory
+.RData
+.Rproj.user/
