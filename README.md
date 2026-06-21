@@ -5,7 +5,7 @@ data with sequential Monte Carlo (particle filtering) and **iterated filtering
 (MIF2)**, via the R [`pomp`](https://kingaa.github.io/pomp/) framework — packaged
 as an interactive [Shiny](https://shiny.posit.co/) dashboard.
 
-**🔗 Live demo:** _<deploy URL goes here>_
+**🔗 Live demo:** https://m-misbahuddin.shinyapps.io/seirs-dashboard/
 
 ![profile likelihood](docs/profile_Beta_B.png)
 
